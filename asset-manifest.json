@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/kazakh-quiz/static/css/main.6b8df30b.css",
+    "main.js": "/kazakh-quiz/static/js/main.7bf4f167.js",
+    "index.html": "/kazakh-quiz/index.html",
+    "main.6b8df30b.css.map": "/kazakh-quiz/static/css/main.6b8df30b.css.map",
+    "main.7bf4f167.js.map": "/kazakh-quiz/static/js/main.7bf4f167.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6b8df30b.css",
+    "static/js/main.7bf4f167.js"
+  ]
+}
